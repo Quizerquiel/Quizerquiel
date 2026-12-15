@@ -11,7 +11,7 @@ entrego funcione, esté probado y esté documentado.
 
 ---
 
-## En qué trabajo
+## Lo que hago
 
 **Sistemas de gestión a la medida**
 Sistema multimódulo para una empresa de manufactura (consultoría por proyectos): inventario, usuarios,
@@ -35,10 +35,12 @@ y Supabase.
 
 ---
 
-## Proyectos
+## Lo que he construido
 
 | Proyecto | Qué es | Stack |
 |---|---|---|
+| [**inventario-n8n**](https://github.com/Quizerquiel/inventario-n8n) | Control de inventario automatizado: un formulario registra los movimientos, se validan y actualizan en Google Sheets, llegan alertas por Telegram y cada mañana un resumen con IA | n8n, Google Sheets, Telegram, Gemini, JavaScript |
+| [**escudo-digital-sv**](https://github.com/Quizerquiel/escudo-digital-sv) | Detector de mensajes y enlaces sospechosos: motor de reglas que calcula el riesgo y explicación con IA | Node.js, Express, JavaScript |
 | [**SistemaFerreteria**](https://github.com/Quizerquiel/SistemaFerreteria) y [**FerreteriaApp**](https://github.com/Quizerquiel/FerreteriaApp) | Sistema de gestión para ferretería: punto de venta, inventario con alertas y kardex, cotizaciones que se convierten en ventas al contado o a crédito, estado de cuenta de clientes y reportes. Demo de portafolio | ASP.NET Core (.NET 10), SQL Server, React, TypeScript, Tailwind, Tauri |
 | [**VersoLibre**](https://github.com/Quizerquiel/VersoLibre) | Comunidad de poesía en línea para publicar y descubrir poemas · [ver en vivo](https://verso-libre.vercel.app/) | Svelte, Vite, Supabase |
 | [**tres-apis**](https://github.com/Quizerquiel/tres-apis) | Casa de cambio con gráfica de tasas, juego de países y sismógrafo con datos reales del USGS | HTML, CSS, JavaScript |
