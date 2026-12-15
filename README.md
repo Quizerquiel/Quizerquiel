@@ -13,39 +13,32 @@ entrego funcione, esté probado y esté documentado.
 
 ## Lo que hago
 
-**Sistemas de gestión a la medida**
-Sistema multimódulo para una empresa de manufactura (consultoría por proyectos): inventario, usuarios,
-compras, ventas, roles y permisos, y generación automática de etiquetas, con integración al ERP del
-cliente y nuevas funcionalidades sobre lo que el ERP no cubría. Stack: C#, .NET y SQL Server.
+**Sistemas de gestión a la medida** · C#, .NET, ASP.NET Core y SQL Server
+Puedo construir sistemas de inventario, ventas, compras y clientes, con usuarios, roles y permisos,
+reportes y generación automática de etiquetas. También integrar un sistema con el ERP de una empresa
+y extender lo que el ERP no cubre. Desarrollo APIs REST y las conecto con aplicaciones web.
 
-**Automatización con IA**
-Control de inventario con n8n: un formulario registra los movimientos, un código en JavaScript los
-valida (rechaza SKU inexistentes y salidas mayores al stock), se actualiza Google Sheets, llega una
-alerta a Telegram cuando algo baja del mínimo y cada mañana un modelo de IA (Gemini) resume qué
-reponer. También una app que detecta señales de fraude en mensajes y enlaces con un motor de reglas
-y explica el resultado con IA, sin dejar que la IA cambie el nivel de riesgo.
+**Automatización con IA** · n8n, JavaScript y APIs de modelos de lenguaje
+Puedo automatizar procesos de punta a punta: un formulario que registra datos, validaciones que
+evitan errores, actualización de hojas de cálculo, alertas por Telegram cuando algo requiere
+atención y resúmenes diarios redactados por IA. También aplicaciones que usan IA para explicar
+resultados sin dejar que la IA decida por sí sola.
+
+**Sitios y aplicaciones web** · Svelte, Next.js, WordPress y Supabase
+Páginas para negocios, catálogos, blogs y comunidades en línea, con cuentas de usuario, roles y
+base de datos en la nube. Diseño adaptable a celular y panel para que el cliente actualice su
+contenido.
 
 **Aseguramiento de calidad (QA)**
-Pruebas funcionales de un sistema de gestión hotelera: detección de errores, reporte de los hallazgos
-y corrección de los problemas encontrados.
+Pruebas funcionales de sistemas completos: encontrar errores antes de que los vea el cliente,
+reportarlos con claridad y corregirlos.
 
-**Desarrollo web**
-Sitios estáticos y dinámicos para negocios y comunidades en línea, con Svelte, Next.js, WordPress
-y Supabase.
+**Aplicaciones móviles** · Kotlin, Java y Android Studio
+Apps Android con lógica de negocio y base de datos.
 
----
-
-## Lo que he construido
-
-| Proyecto | Qué es | Stack |
-|---|---|---|
-| [**inventario-n8n**](https://github.com/Quizerquiel/inventario-n8n) | Control de inventario automatizado: un formulario registra los movimientos, se validan y actualizan en Google Sheets, llegan alertas por Telegram y cada mañana un resumen con IA | n8n, Google Sheets, Telegram, Gemini, JavaScript |
-| [**escudo-digital-sv**](https://github.com/Quizerquiel/escudo-digital-sv) | Detector de mensajes y enlaces sospechosos: motor de reglas que calcula el riesgo y explicación con IA | Node.js, Express, JavaScript |
-| [**SistemaFerreteria**](https://github.com/Quizerquiel/SistemaFerreteria) y [**FerreteriaApp**](https://github.com/Quizerquiel/FerreteriaApp) | Sistema de gestión para ferretería: punto de venta, inventario con alertas y kardex, cotizaciones que se convierten en ventas al contado o a crédito, estado de cuenta de clientes y reportes. Demo de portafolio | ASP.NET Core (.NET 10), SQL Server, React, TypeScript, Tailwind, Tauri |
-| [**VersoLibre**](https://github.com/Quizerquiel/VersoLibre) | Comunidad de poesía en línea para publicar y descubrir poemas · [ver en vivo](https://verso-libre.vercel.app/) | Svelte, Vite, Supabase |
-| [**tres-apis**](https://github.com/Quizerquiel/tres-apis) | Casa de cambio con gráfica de tasas, juego de países y sismógrafo con datos reales del USGS | HTML, CSS, JavaScript |
-| [**AnalisisSentimientos**](https://github.com/Quizerquiel/AnalisisSentimientos) | Aplicación de análisis de sentimientos | Python, Streamlit |
-| [**Portafolio**](https://quizerquiel.github.io) | Más proyectos y detalles | Vite |
+**Seguridad desde el diseño**
+Control de acceso por roles, protección de datos y buenas prácticas bajo los lineamientos de
+ISO/IEC 27001.
 
 ---
 
@@ -60,6 +53,8 @@ y Supabase.
 **Herramientas** Git, GitHub, Scrum, Kanban (Trello)
 
 ---
+
+Mis proyectos están fijados arriba en mi perfil.
 
 ## Contacto
 
